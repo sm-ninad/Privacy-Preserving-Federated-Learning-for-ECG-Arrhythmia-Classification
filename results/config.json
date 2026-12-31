@@ -1,0 +1,23 @@
+{
+  "data_dir": "/kaggle/input/datasets/shayanfazeli/heartbeat",
+  "out": "results",
+  "experiments": [
+    "centralized",
+    "fedavg_iid",
+    "fedavg_noniid",
+    "fedprox_noniid",
+    "local_noniid"
+  ],
+  "clients": 5,
+  "rounds": 20,
+  "local_epochs": 1,
+  "participation": 1.0,
+  "alpha": 0.5,
+  "mu": 0.01,
+  "val_frac": 0.1,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weighted_loss": false,
+  "seed": 42,
+  "quick": false
+}
